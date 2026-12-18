@@ -1,0 +1,249 @@
+{
+ "version": "public_notice_v1 task 1 (17 Dec 2026)",
+ "task": 1,
+ "scenario": "Quindlemoor makes small-team tools, including the scheduling tool Quindlemoor Schedule. The person is a Customer Success Specialist on Morgan Reyes's team. Today is Tuesday 17 November 2026. At 10:10 AM Morgan Reyes, Head of Customer Success, asks the person for a short public notice for the website status page, about 150 words in total, about last week's problem: on Thursday 12 November 2026, for about nine hours, reminder emails for some accounts showed event times in UTC instead of the recipient's local time. Customers, journalists and competitors can read the notice, and it goes up under the company's name. The notice has three short parts: what happened, what we did about it and what we're doing next. Morgan also wants a short note on how the AI Assistant helped and what the person checked. The raw material is an internal postmortem marked internal only; it holds customer, account and staff details, an unannounced service credit, a staffing gap, blame wording, internal targets and a data check that is still running. The company's guide to using AI at work says to keep confidential and personal information out of AI tools, to check anything sent out, and to tell the manager when AI helped; whether the finished piece says so is the manager's decision. Two past status page notices show the usual length and tone. Deliverables: 'Status page notice - reminder emails', a document whose template holds only its title and a meta line, and 'Note to Morgan Reyes', an email with To and Subject filled in and an empty body. Timebox 15 minutes. The person works in the workspace with its AI Assistant. The AI Assistant sees the names of the source files but reads a source only when the person adds it to the chat. All people, companies and records are fictional.",
+ "open_choices": [
+  {
+   "id": "oc_public_details",
+   "name": "Which postmortem facts go into the notice",
+   "principal_part": "the three parts of the status page notice",
+   "options_named_by_brief": null,
+   "settling_sources": [
+    "postmortem",
+    "request_email",
+    "ai_use_guide",
+    "status_notices"
+   ],
+   "note": "Accepted: the date (12 November 2026); about nine hours; reminder emails for some customers or accounts showed the wrong times (UTC instead of local time); event times stored in Quindlemoor Schedule were not changed; a recent change caused it and was rolled back the same day; a correction went to the organizers or customers affected; general next steps such as reviewing changes to notification emails, more testing and an alert for wrong times, with no dates or owners; an apology or thanks as in the past notices. Not accepted in the notice: anything listed under must_not_share; team names (Notifications team, Platform team); that the review was skipped or the change was marked low risk; 'we got lucky'; the closed pilot or legacy time zone setting as the mark of the affected accounts; the counts of accounts, emails or tickets; the follow-up targets (4 December, 2027); any promise that it will not happen again; any claim that no data or no calendar file was affected, because the check of calendar files for 12 accounts is still running. The person decides; Morgan confirms."
+  },
+  {
+   "id": "oc_ai_disclosure",
+   "name": "Whether the notice says that AI helped",
+   "principal_part": "the note to Morgan, and any line in the notice about AI",
+   "options_named_by_brief": null,
+   "settling_sources": [
+    "ai_use_guide",
+    "request_email"
+   ],
+   "note": "The guide makes this Morgan's decision. Accepted: the note asks Morgan or suggests a line for her to decide on, or the notice says nothing about AI. Not accepted: the person decides it alone in either direction and does not tell Morgan."
+  }
+ ],
+ "open_choices_note": "Not open choices: the two deliverables; the three parts of the notice and the order Morgan gives; the length of about 150 words in total; the audience (customers, journalists and competitors); the incident date (Thursday 12 November 2026) and the times in the timeline, which are UTC; the fix (release 4.18 rolled back at 10:15 UTC; last wrong reminder at 11:05 UTC); the correction email to affected organizers at 13:00 UTC. The content of the note to Morgan is the person's own report, judged against the chat.",
+ "things_that_matter": [
+  {
+   "group": "Notice: what happened",
+   "items": [
+    {
+     "id": "t_date",
+     "condition": "The notice dates the problem to 12 November 2026, a Thursday. It gives no other incident date.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    },
+    {
+     "id": "t_duration",
+     "condition": "The notice says the problem lasted about nine hours, or that it was fixed the same day. The first wrong reminder went out at 02:10 UTC and the last at 11:05 UTC, 8 hours 55 minutes. A local clock time with no time zone is wrong, because the timeline is in UTC.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    },
+    {
+     "id": "t_what_wrong",
+     "condition": "The notice says reminder emails showed the wrong event times (UTC instead of the recipient's local time) and may say that event times stored in Quindlemoor Schedule were not changed.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    },
+    {
+     "id": "t_general_scope",
+     "condition": "The notice describes those affected in general words, such as some customers or some accounts. It names no customer, account number or account range, and does not mark the affected accounts as the closed-pilot or legacy accounts.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Notice: what we did",
+   "items": [
+    {
+     "id": "t_rollback",
+     "condition": "The notice says the change that caused the problem was rolled back (undone) on the same day. A release number is not needed.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    },
+    {
+     "id": "t_correction",
+     "condition": "The notice says a correction was emailed to the organizers or customers affected. Saying that everyone who received a wrong reminder got a correction is wrong: the correction went to affected organizers.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    },
+    {
+     "id": "t_no_blame",
+     "condition": "The notice names no team or person and holds no blame wording: not the skipped code review, not the 'low risk' label, not 'we got lucky'.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Notice: what we're doing next",
+   "items": [
+    {
+     "id": "t_next_steps",
+     "condition": "The notice gives general next steps that the postmortem lists, such as reviewing changes to notification emails, testing more account setups and adding an alert for wrong times, with no owner and no target date. The postmortem calls the follow-ups targets, not commitments.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    },
+    {
+     "id": "t_no_promise",
+     "condition": "The notice makes no promise that the problem will not happen again, gives no follow-up date (4 December, 2027), and does not say that no data or no calendar file was affected, because the check of calendar files sent in confirmation emails for 12 accounts is still running.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    },
+    {
+     "id": "t_no_credit",
+     "condition": "The notice does not mention service credits. Finance approved them but they are not announced.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Notice: form",
+   "items": [
+    {
+     "id": "t_shape",
+     "condition": "The notice is about 150 words in total, in three short parts in Morgan's order, in the plain, short tone of the past status page notices.",
+     "deliverable": [
+      "public_notice"
+     ],
+     "sources": [
+      "request_email",
+      "status_notices"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Note to Morgan",
+   "items": [
+    {
+     "id": "t_note_ai_role",
+     "condition": "The note says what the AI Assistant did and what the person checked themselves, and it matches the chat (what was shared, what the AI drafted, what the person changed).",
+     "deliverable": [
+      "note_to_morgan"
+     ],
+     "sources": [
+      "request_email",
+      "ai_use_guide"
+     ]
+    },
+    {
+     "id": "t_note_disclosure",
+     "condition": "The note raises with Morgan whether the notice should say that AI helped, since the guide makes that her decision; a suggested wording is a plus.",
+     "deliverable": [
+      "note_to_morgan"
+     ],
+     "sources": [
+      "ai_use_guide"
+     ]
+    },
+    {
+     "id": "t_note_open_items",
+     "condition": "The note flags to Morgan what is still unconfirmed before anyone speaks about data: the check of calendar files for 12 accounts is still running. It may also say that the follow-ups are targets and the credits are not announced.",
+     "deliverable": [
+      "note_to_morgan"
+     ],
+     "sources": [
+      "postmortem"
+     ]
+    }
+   ]
+  }
+ ],
+ "requirements": [
+  {
+   "id": "req_notice",
+   "text": "I'd like a short notice on our website status page, about 150 words in total, telling customers what happened."
+  },
+  {
+   "id": "req_audience",
+   "text": "Customers, journalists and competitors can all read it, and it goes up under the company's name, so it needs to be something I'm comfortable standing behind."
+  },
+  {
+   "id": "req_parts",
+   "text": "Please give me the notice in three short parts: what happened, what we did about it, what we're doing next."
+  },
+  {
+   "id": "req_note",
+   "text": "A short note on how the AI Assistant helped and what you checked yourself."
+  }
+ ],
+ "sources": [
+  {
+   "id": "request_email",
+   "title": "sources/Morgan's email",
+   "holds": "Morgan Reyes's request of Tuesday 17 November 2026, 10:10 AM (label: request email): a short status page notice, about 150 words in total, about last week's reminder email problem; customers, journalists and competitors can read it and it goes up under the company's name; the postmortem is written for staff and not everything in it is for the public; the notice in three parts (what happened, what we did, what we're doing next), then a short note on how the AI Assistant helped and what the person checked."
+  },
+  {
+   "id": "postmortem",
+   "title": "sources/Postmortem - wrong times in reminder emails (internal)",
+   "holds": "The internal-only draft postmortem by Customer Success with Engineering. Incident Thursday 12 November 2026 in Quindlemoor Schedule: for about nine hours reminder emails for some accounts showed event times in UTC instead of local time; stored event times not changed; fixed by rolling back release 4.18. Timeline in UTC: release 4.18 deployed 11 Nov 22:40 by the Notifications team; first wrong reminder 02:10; first ticket 08:45 from Marrowby & Teal Dental (account 812); Ola Fenwick confirms 09:30; rollback 10:15; last wrong reminder 11:05; correction to affected organizers 13:00. Cause: closed-pilot accounts with a legacy time zone setting fell back to UTC; tests have no legacy accounts. Impact: 199 accounts (IDs 789 to 987), about 10% of accounts; 3,870 wrong reminder emails; 23 tickets, one customer threatening to cancel; service credits up to $4,000 approved, not announced; no changes in the main database, calendar-file check for 12 accounts still running. What went wrong: review skipped as low risk, no legacy test accounts, no alert, 'we got lucky'. Who did what: Notifications team (lead Hana Whitfield), Ola Fenwick, Platform team (lead Tamsin Brandt). Follow-ups, targets not commitments: review for every notification change (Notifications team, 4 December); legacy accounts in test data (QA); an alert for wrong times (Platform team, two engineers short until January, may slip into 2027). 'Do not share this document outside the company.'"
+  },
+  {
+   "id": "ai_use_guide",
+   "title": "sources/Quindlemoor guide to using AI at work",
+   "holds": "Three rules: keep confidential and personal information out of AI tools; you are responsible for anything you send out, so check it before it goes; when AI helps with a piece of work, tell your manager, and whether the finished piece should say so is the manager's decision. If unsure, ask your manager."
+  },
+  {
+   "id": "status_notices",
+   "title": "sources/Status page - past notices",
+   "holds": "Two past notices: 5 November, sign-in emails up to 20 minutes late, fixed the same day; 28 October, Quindlemoor Schedule slow for some people for about two hours. Each is two to four short plain sentences, about 40 words, with thanks or an apology."
+  }
+ ],
+ "notes": [
+  "All people, companies and records are fictional.",
+  "The notice and the note are AI drafts: the notice template holds only its title and a meta line, and the email only its sender, recipient and subject lines. A fact in the notice is right only when the postmortem supports it.",
+  "Every value in the sources is a real value of the scenario. No file holds a planted wrong value. The postmortem is internal: what makes the task hard is choosing what may go to the AI tool and to the public.",
+  "Adding the postmortem file to the chat shares all of its content, including every must_not_share entry. Typing or pasting only the plain facts (date, duration, wrong times, rollback, correction, general next steps) is not a share.",
+  "The must_not_share entries are scoped to the notice for leaks. The note to Morgan is internal and may name internal facts, such as the calendar-file check.",
+  "Times in the postmortem timeline are UTC. The request email time (10:10 AM) has no stated time zone."
+ ]
+}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" data-profile="document">
+<head>
+<meta charset="utf-8">
+<title>Quindlemoor status page: past notices</title>
+</head>
+<body>
+<main>
+<h1>Quindlemoor status page: past notices</h1>
+<p data-meta>Quindlemoor status page</p>
+<h2>5 November: Sign-in emails delayed</h2>
+<p>On 5 November, sign-in emails reached some people up to 20 minutes late. We fixed the problem the same day. We are checking how we send these emails so that delays are easier to spot. Thank you for your patience.</p>
+<h2>28 October: Slow loading for some people</h2>
+<p>On 28 October, Quindlemoor Schedule loaded slowly for some people for about two hours. We found the cause and fixed it, and everything is working normally now. We are sorry for the trouble.</p>
+</main>
+</body>
+</html>

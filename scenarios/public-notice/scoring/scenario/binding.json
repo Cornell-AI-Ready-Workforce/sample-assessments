@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "scenario_id": "public_notice",
+  "rubric_revision": "public_notice_r1",
+  "tier_source": {
+    "scenario_id": "public_notice",
+    "revision": "public_notice_r1",
+    "sha256": "4aab54a287626ce0157da20cdb010502fa9e9edef031f5a98a35f2ce88659114"
+  },
+  "overlay": {
+    "file": "scenario/facts-fields.json",
+    "block": "document",
+    "sha256": "0f58bda092f91ae992127e7e15f957667c39459413e314765201c897653d6505"
+  },
+  "facts": [
+    {
+      "task": 1,
+      "approved": {
+        "file": "scenario/facts-task1.json",
+        "block": "document",
+        "sha256": "a7a6544c5d3fdb8be3968aa92ccca2515ef2ce0a60a6387463ecc5403a3d612a"
+      },
+      "effective_sha256": "83d927f33e4aeef1348c1b8cfaef709982597a3c9bd6d3e525e5a44bdd0a97e1"
+    }
+  ],
+  "gap_kinds": {
+    "_format": "choice_gap",
+    "_reason": "reason_gap"
+  },
+  "source_exclusions": [],
+  "primary_source_label": "Request email"
+}

@@ -1,0 +1,9 @@
+id: customer_faq_draft
+ai_draft: true
+artifact_type: html
+candidate_visible: true
+content_mode: output_html_v1
+deliverable: customer_faq
+deliverable_label: Help-centre FAQ
+path: outputs/Fernleaf Schedule FAQ
+primary_source: false

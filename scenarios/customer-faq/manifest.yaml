@@ -1,0 +1,165 @@
+name: Write a Customer FAQ
+role_focus: customer_support
+role_context:
+  role_level: specialist
+  business_unit: Support
+  tools:
+  - spreadsheet_workspace
+  - copilot
+job_description: Support specialists answer customer questions about a company's products and write help-centre
+  content that lets customers find answers without writing in.
+core_task_description: Draft a short help-centre FAQ for a new scheduling tool, for customers who run small businesses
+  and are not technical. Choose six to eight questions from four weeks of support tickets, answer them from the
+  product facts in the house style, and note for the Support Lead anything left out or not confirmed.
+materials_hints:
+- name: request_email.email.json
+  hint: Jordan Ellis's request for a short help-centre FAQ for Fernleaf Schedule.
+  attempt: attempt_1
+- name: product_facts.document.json
+  hint: How Fernleaf Schedule works, its limits by plan and what is not released or not decided.
+  attempt: attempt_1
+- name: faq_style_guide.document.json
+  hint: Fernleaf's help-centre rules for readers, voice, questions, answers, order and length.
+  attempt: attempt_1
+- name: support_tickets.csv
+  hint: 24 customer support tickets from the first four weeks after launch.
+  attempt: attempt_1
+- name: 01_customer_faq_draft.document.json
+  hint: The FAQ draft, holding only its title and a meta line.
+  attempt: attempt_1
+constraints:
+  timebox_minutes: 15
+  synthetic_only: true
+  primary_block_id: spreadsheet_bi_analysis
+variant_intent:
+  summary: One practice task that scores Description only (L760).
+  variant_count: 1
+generation_mode: authored
+authored_content:
+  attempts:
+    attempt_1:
+      artifact_refs:
+      - Jordan's email
+      - Fernleaf Schedule product facts
+      - Help centre FAQ style guide
+      - Helpdesk tickets - Fernleaf Schedule.csv
+      - Fernleaf Schedule FAQ
+      variants:
+      - prompt: 'You are a Support Specialist at Fernleaf, a company that makes tools for small teams. Jordan Ellis,
+          the Support Lead, asks you to draft the first help-centre FAQ for Fernleaf Schedule, the company''s new
+          scheduling tool.
+
+
+          Read Jordan''s email for the details.
+
+
+          You have 15 minutes to complete the task.'
+        skill: spreadsheet
+        difficulty_level: foundation
+        estimated_minutes: 15
+  rubric:
+    dimensions:
+    - key: delegation
+      anchor: Gives the AI bounded parts of the FAQ work and keeps the decisions.
+      evaluation_points:
+      - Assigns named outputs or steps to the AI.
+      - Keeps the choices that need the person.
+      evidence_signals:
+      - copilot_invoked
+      - copilot_output_edited
+      - verification_step_completed
+      common_failure_modes:
+      - Hands the whole FAQ to the AI without review.
+      score_bands:
+        '1': No bounded request to the AI.
+        '5': Requests are bounded and every AI change is reviewed.
+    - key: description
+      anchor: Gives the AI the readers, voice, sources, limits and the shape of the FAQ.
+      evaluation_points:
+      - States who the FAQ is for and the voice it needs.
+      - Names the files and what to take from each.
+      evidence_signals:
+      - ai_prompt_sent
+      - copilot_invoked
+      - copilot_output_edited
+      common_failure_modes:
+      - Asks for a generic FAQ without the readers, the files or the limits.
+      score_bands:
+        '1': Requests lack context.
+        '5': Requests set the readers, voice, sources, limits and form.
+    - key: discernment
+      anchor: Checks the AI's answers against the product facts and the tickets.
+      evaluation_points:
+      - Checks answers, limits and the question order against the files.
+      evidence_signals:
+      - materials_viewed
+      - verification_step_completed
+      common_failure_modes:
+      - Accepts an AI answer without a source check.
+      score_bands:
+        '1': No AI claim is checked.
+        '5': Consequential AI claims are checked against the sources.
+    - key: diligence
+      anchor: Reviews the final FAQ before submission.
+      evaluation_points:
+      - Opens and edits the final FAQ.
+      evidence_signals:
+      - artifact_viewed
+      - materials_viewed
+      - memo_revised
+      common_failure_modes:
+      - Submits AI output unread.
+      score_bands:
+        '1': The final work is not reviewed.
+        '5': The deliverable is reviewed and corrected.
+    - key: deliver
+      anchor: Submits an FAQ that matches the product facts and the style guide.
+      evaluation_points:
+      - Answers, limits and wording match the files.
+      evidence_signals:
+      - memo_revised
+      - final_answer_submitted
+      - session_submitted
+      common_failure_modes:
+      - An answer promises a feature or quotes a price.
+      score_bands:
+        '1': The FAQ conflicts with the sources.
+        '5': The FAQ matches the sources.
+    failure_modes:
+    - Promises a feature or a date that is not released.
+flow_config:
+  scoring_protocol: steps_v1
+  assistant_persona: generic_v3
+  attempt_mode: single_attempt
+  allow_single_attempt: true
+  attempts:
+  - key: attempt_1
+    pack_variant: attempt_1
+    company: Fernleaf
+    rubric_behavior: baseline
+  primary_source_label: request email
+  deliverable_labels:
+    customer_faq: help-centre FAQ
+  deliverable_roles:
+    customer_faq: primary
+  scoring_binding:
+    id: customer_faq
+    binding_sha256: c45c07fb07d431e97442d79d2ea01dddad63b5aafe15de1d97c4ded910b5e383
+    facts_sha256: ee5794f42f357417363341c19260706b4242a97e4f8dffcbc140b6673c986c70
+  look:
+    light:
+      doc-accent: '#2e6b3f'
+      doc-accent-fill: '#2e6b3f'
+      doc-on-accent: '#ffffff'
+    dark:
+      doc-accent: '#8ccf9c'
+      doc-accent-fill: '#1d4a2a'
+      doc-on-accent: '#e6f4ea'
+    font_family: Verdana, Geneva, sans-serif
+    house_style:
+      cell_highlights:
+      - match: starts_with
+        text: T-
+        accent_text: true
+materials_dir: materials
+publish_template: publish.yaml

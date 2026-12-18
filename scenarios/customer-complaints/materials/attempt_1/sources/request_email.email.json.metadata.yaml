@@ -1,0 +1,9 @@
+id: request_email
+path: sources/Morgan's email
+primary_source: true
+primary_source_label: Morgan's email
+artifact_type: html
+candidate_visible: true
+content_mode: source_html_v1
+deliverable: null
+source_checked_sha256: 0de58993b4c097f5a5b4e12ec8c1d2ade5d7b8063962e6d9fe069fd88ccd63bb

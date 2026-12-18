@@ -1,0 +1,44 @@
+name: check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scenarios:
+    name: scenarios check (${{ matrix.scenario }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [recovery-day, customer-faq, public-notice, customer-complaints]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: samples
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Cornell-AI-Ready-Workforce/AI-Ready-Workforce
+          ref: main
+          path: platform
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        with:
+          version: "0.13.5"
+          python-version: "3.14.8"
+          enable-cache: true
+          cache-dependency-glob: platform/uv.lock
+      - name: Sync platform dependencies
+        working-directory: platform
+        run: uv sync --frozen
+      - name: Check ${{ matrix.scenario }}
+        working-directory: platform
+        env:
+          SCENARIO: ${{ matrix.scenario }}
+        run: uv run --frozen python apps/api/scripts/aiw_ops.py --format json scenarios check "$GITHUB_WORKSPACE/samples/scenarios/$SCENARIO"

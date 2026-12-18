@@ -1,0 +1,9 @@
+id: request_email
+path: sources/Jordan's email
+primary_source: true
+primary_source_label: Jordan's email
+artifact_type: html
+candidate_visible: true
+deliverable: null
+content_mode: source_html_v1
+source_checked_sha256: ac46bf173d9f906ec21fc45d9cd4a4b705466bb4d0d96192f4f96fcb587e0188

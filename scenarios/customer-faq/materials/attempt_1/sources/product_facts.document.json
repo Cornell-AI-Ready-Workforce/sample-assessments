@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-profile="document">
+<head>
+<meta charset="utf-8">
+<title>Fernleaf Schedule: product facts</title>
+</head>
+<body>
+<main>
+<h1>Fernleaf Schedule: product facts</h1>
+<p data-meta>Fernleaf · Support team reference</p>
+<p>Fernleaf Schedule launched on 19 October 2026. It helps a group find a time that works for everyone.</p>
+<h2>How it works</h2>
+<p>One person, the organizer, creates an event and proposes several possible times. Everyone else says which of those times they can do. Fernleaf Schedule shows the organizer which time suits the most people, and the organizer picks the final time.</p>
+<h2>Creating an event</h2>
+<p>The organizer gives the event a title, a length, and at least two possible times. The event has a time zone, which the organizer sets.</p>
+<h2>Getting people to respond</h2>
+<ul><li>The organizer opens the event and chooses <strong>Share</strong>. They can copy a link and send it any way they like, or type email addresses so Fernleaf sends an invite email.</li><li>People who get the link do not need an account. They open it, type their name, mark each time <strong>Yes</strong>, <strong>If needed</strong> or <strong>No</strong>, and press <strong>Send</strong>.</li><li>The invite email has a <strong>Reply</strong> button that opens the same page. Invite emails sometimes end up in spam or junk folders.</li><li>The link stops working 30 days after the event is created, or as soon as the organizer picks a final time, whichever comes first.</li><li>The <strong>Results</strong> tab shows who has replied and who has not. The organizer can press <strong>Remind</strong> there to email the people who have not replied.</li></ul>
+<h2>Finding the best time</h2>
+<ul><li>On the <strong>Results</strong> tab, the time with the most Yes answers is marked <strong>Best time</strong>. If there is a tie, the tied times are all marked. If needed answers are shown but do not count as Yes.</li><li>Fernleaf Schedule does not pick the final time for you. The organizer chooses it with <strong>Pick this time</strong>.</li><li>On the phone app, open the event and tap <strong>Results</strong> at the bottom of the screen.</li><li>Only the organizer sees results, unless they turn on <strong>Show results to everyone</strong> in Event settings.</li></ul>
+<h2>Time zones</h2>
+<p>Each person sees the times in the time zone of their own device. The event's time zone is shown at the top as a reminder. If someone travels, the times they see change with their device. The event itself does not change.</p>
+<h2>Changing an event</h2>
+<ul><li>To add or remove possible times, the organizer goes to Event settings &gt; Edit times.</li><li>When times are added, people who already replied keep their answers and get an email asking them to answer for the new times.</li><li>When a time is removed, the answers for that time are deleted.</li><li>After a final time is picked, everyone who replied gets an email with the time. To change it, the organizer chooses <strong>Reopen event</strong> in Event settings and picks again. Everyone gets a new email.</li></ul>
+<h2>Calendar connection</h2>
+<p>Fernleaf Schedule does not connect to calendars yet, so people mark their times by hand. A calendar connection is planned, but no date has been set.</p>
+<h2>Limits by plan</h2>
+<table><thead><tr><th>Plan</th><th>Open events</th><th>People answering each event</th></tr></thead><tbody><tr><th scope="row">Free plan</th><td>Up to 3</td><td>Up to 10</td></tr><tr><th scope="row">Paid plans</th><td>No limit</td><td>Up to 100</td></tr></tbody></table>
+<p>Plan prices are on the plans page.</p>
+<h2>Not decided</h2>
+<blockquote>Whether the free plan limits will change has not been decided. Support should only quote the limits above.</blockquote>
+</main>
+</body>
+</html>

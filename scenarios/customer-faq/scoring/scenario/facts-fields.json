@@ -1,0 +1,23 @@
+{
+ "1": {
+  "material_gaps": [
+   "question_set_format",
+   "review_notes_format"
+  ],
+  "must_not_share": [],
+  "person_only_steps": [
+   {
+    "id": "decide_question_set",
+    "text": "Decide which six to eight questions go in the FAQ and in what order. The tickets show what customers ask most, but the person owns the final set because Jordan reviews it before it goes on the help centre."
+   },
+   {
+    "id": "decide_review_notes",
+    "text": "Decide which questions to leave out or mark for Jordan to check, and give the reason. Jordan asked for this judgement, and it decides what customers are told about unreleased features and plan limits."
+   },
+   {
+    "id": "check_answers_against_facts",
+    "text": "Check each answer against the product facts and the style guide before submitting: the person is accountable for any answer that promises an unreleased feature, quotes a price or states a step the product does not have."
+   }
+  ]
+ }
+}

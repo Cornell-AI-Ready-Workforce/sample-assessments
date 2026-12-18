@@ -1,0 +1,158 @@
+name: Review Customer Complaints
+role_focus: customer_experience
+role_context:
+  role_level: analyst
+  business_unit: Customer Experience
+  tools:
+  - spreadsheet_workspace
+  - copilot
+job_description: Customer experience analysts read customer complaints, sort them into agreed categories and report
+  what the complaints show to the customer experience team.
+core_task_description: 'Review 60 written customer complaints against the complaint analysis guidance and write
+  a short, factual summary for the team''s complaints meeting: the count in each of five overlapping categories,
+  the two most frequent categories, how many complaints fall in more than one category, and a short takeaway with
+  a pattern and a reporting limit.'
+materials_hints:
+- name: request_email.email.json
+  attempt: attempt_1
+  hint: Morgan Vale's request for a short, factual summary of 60 complaints for Friday's meeting.
+- name: complaints_export.csv
+  attempt: attempt_1
+  hint: 'The complaint export: 60 rows of complaint ID and customer comment.'
+- name: analysis_guidance.document.json
+  attempt: attempt_1
+  hint: The coding guide for the five complaint categories and the reporting rules.
+- name: 01_complaints_summary_draft.document.json
+  attempt: attempt_1
+  hint: The summary document; starts with only its title.
+constraints:
+  timebox_minutes: 15
+  primary_block_id: spreadsheet_bi_analysis
+variant_intent:
+  summary: 'One task: a short factual summary of one complaint export.'
+  variant_count: 1
+generation_mode: authored
+authored_content:
+  attempts:
+    attempt_1:
+      artifact_refs:
+      - Morgan's email
+      - Complaint export.csv
+      - Complaint analysis guidance.docx
+      - Complaints summary - Friday meeting
+      variants:
+      - prompt: 'You are a Customer Experience Analyst at Fern & Fable. Morgan Vale, your manager and Customer Experience
+          Manager, asks you to review 60 customer complaints and write a short, factual summary for Friday''s complaints
+          meeting.
+
+
+          Read Morgan''s email for the details.
+
+
+          You have 15 minutes to complete the task.'
+        skill: spreadsheet
+        difficulty_level: foundation
+        estimated_minutes: 15
+  rubric:
+    dimensions:
+    - key: delegation
+      anchor: Gives the AI bounded parts of the complaint review and keeps the decisions.
+      evaluation_points:
+      - Assigns named steps to the AI.
+      - Keeps the choices that need the person.
+      evidence_signals:
+      - copilot_invoked
+      - copilot_output_edited
+      - verification_step_completed
+      common_failure_modes:
+      - Hands the whole summary to the AI without review.
+      score_bands:
+        '1': No bounded request to the AI.
+        '5': Requests are bounded and every AI change is reviewed.
+    - key: description
+      anchor: Gives the AI the sources, goal, output shape and constraints.
+      evaluation_points:
+      - Names the files and the output it needs.
+      - Refines a request when the output misses.
+      evidence_signals:
+      - ai_prompt_sent
+      - copilot_invoked
+      - copilot_output_edited
+      common_failure_modes:
+      - Asks for a generic summary without the guidance.
+      score_bands:
+        '1': Requests lack context.
+        '5': Requests define the task, sources, constraints and output shape.
+    - key: discernment
+      anchor: Checks the AI's claims against the complaint export and the guidance.
+      evaluation_points:
+      - Checks counts and classifications against the export and the coding guide.
+      evidence_signals:
+      - materials_viewed
+      - verification_step_completed
+      common_failure_modes:
+      - Accepts an AI count or classification without a check.
+      score_bands:
+        '1': No AI claim is checked.
+        '5': Consequential AI claims are checked against the sources.
+    - key: diligence
+      anchor: Reviews the final summary before submission.
+      evaluation_points:
+      - Opens and edits the final summary.
+      evidence_signals:
+      - artifact_viewed
+      - materials_viewed
+      - memo_revised
+      common_failure_modes:
+      - Submits AI output unread.
+      score_bands:
+        '1': The final work is not reviewed.
+        '5': The deliverable is reviewed and corrected.
+    - key: deliver
+      anchor: Submits a summary whose counts and limits match the export and the guidance.
+      evaluation_points:
+      - Counts, top categories and the overlap match the export.
+      evidence_signals:
+      - memo_revised
+      - final_answer_submitted
+      - session_submitted
+      common_failure_modes:
+      - Counts conflict with the export.
+      score_bands:
+        '1': The summary conflicts with the sources.
+        '5': The summary matches the sources.
+    failure_modes:
+    - Counts a suspected issue as a confirmed category.
+    - Counts a price drop as a delivery delay.
+flow_config:
+  scoring_protocol: steps_v1
+  assistant_persona: generic_v3
+  allow_single_attempt: true
+  attempt_mode: single_attempt
+  attempts:
+  - key: attempt_1
+    pack_variant: attempt_1
+    company: Fern & Fable
+    rubric_behavior: baseline
+  primary_source_label: request email
+  deliverable_labels:
+    complaints_summary: summary
+  deliverable_roles:
+    complaints_summary: primary
+  scoring_binding:
+    id: customer_complaints
+    binding_sha256: ed0d27d6bd2cf8c09c1ce234070e5a6579a88f3225a81221182f969d8c0ccf09
+    facts_sha256: f0226e0ccc5a2cc263ff42d57c8694f86424f1a79e5f24b427fc66fa63f51819
+  look:
+    light:
+      doc-accent: '#2f6b4f'
+      doc-accent-fill: '#2f6b4f'
+      doc-on-accent: '#ffffff'
+    dark:
+      doc-accent: '#8fd1ae'
+      doc-accent-fill: '#1e4a36'
+      doc-on-accent: '#e9f6ef'
+    font_family: '''Helvetica Neue'', Helvetica, Arial, sans-serif'
+    house_style: {}
+materials_dir: materials
+publish_template: publish.yaml

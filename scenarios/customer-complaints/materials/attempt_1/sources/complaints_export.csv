@@ -1,0 +1,61 @@
+complaint_id,customer_comment
+C001,My parcel arrived five days later than the stated delivery window.
+C002,"Tracking showed out for delivery for three days, and my parcel finally arrived after the promised Friday deadline."
+C003,The estimated arrival was Monday but the package turned up on Friday.
+C004,I paid for expedited shipping but it arrived after the promised date.
+C005,The order has not arrived although the delivery estimate passed four days ago.
+C006,Delivery was a week late and no revised arrival date was shared.
+C007,The parcel reached me after the promised delivery date and missed the birthday it was ordered for.
+C008,The tracking page showed no movement until several days after the promised delivery date; the parcel arrived late.
+C009,I ordered two weeks ahead but the parcel was delivered three days late.
+C010,The shipping estimate was two days and it took eight.
+C011,I received a delivery notification on Tuesday but the parcel arrived after the promised Thursday deadline; I cannot tell when the courier actually attempted delivery.
+C012,The courier did not deliver on the confirmed day.
+C013,My order arrived late even though I chose the faster delivery option.
+C014,The promised arrival window kept slipping and the parcel was finally delivered after the revised deadline.
+C015,The parcel is still in transit past the latest date shown at checkout.
+C016,The promised Friday delivery became the following Wednesday.
+C017,"The mug arrived cracked along its handle. Its colour also looks slightly different from the listing photo, but I cannot tell whether it is the wrong variant."
+C018,The lamp shade was dented straight out of the box.
+C019,The blender jug was shattered when I opened the parcel.
+C020,The notebook cover was torn on arrival.
+C021,The glass storage container arrived with a chipped rim.
+C022,The chair leg was broken when delivered.
+C023,The mirror had a long crack across it when I unpacked it.
+C024,The headphones had a snapped hinge on arrival.
+C025,The ceramic plate was in pieces inside the package.
+C026,The picture frame had a cracked glass panel when it arrived.
+C027,The water bottle lid was broken inside the unopened package.
+C028,"I ordered a blue scarf but received a red one. The outer packaging was scuffed, though the scarf itself looks undamaged."
+C029,The medium jumper I ordered was replaced by an extra-large size.
+C030,My order was for the wireless mouse but I received a keyboard.
+C031,I selected a black case and got a green case instead.
+C032,I received the 500 ml bottle rather than the 1 litre version I purchased.
+C033,The package contained a different book title from my order.
+C034,I ordered a set of six glasses but received the four-glass product instead.
+C035,The model number on the headphones is not the one I bought.
+C036,I chose the floral bedsheet pattern but received plain white.
+C037,"The jacket went on sale the day after I paid full price, before it was delivered."
+C038,The website reduced the listed price while my parcel was still in transit.
+C039,I paid full price on Tuesday and the item was discounted on Wednesday before arrival.
+C040,The price dropped shortly after checkout and before the parcel reached me.
+C041,"I saw a lower price for the identical product while waiting for dispatch. Tracking had not updated, but the promised delivery date was still days away."
+C042,The product was advertised at a lower price two days after my order.
+C043,The same lamp was cheaper on the site while my order was being packed.
+C044,The price fell by twenty dollars before I received the order.
+C045,I was disappointed that the promotion started after checkout but before delivery.
+C046,The store lowered the advertised price of my item while it was on its way.
+C047,My order listed two towels but only one was in the box.
+C048,The included charging cable was absent from the package.
+C049,One of the three purchased notebooks was missing.
+C050,"The accessory pouch listed in my order confirmation was missing. The packaging also looked crushed, but I cannot tell whether any product was damaged."
+C051,I ordered a bundle with four bowls but only received three.
+C052,The parcel arrived four days late and the ceramic bowl was cracked. I cannot tell whether the crack happened in shipping or before dispatch.
+C053,My order was delayed past the delivery window and the lamp arrived dented.
+C054,The order arrived a week late and contained the wrong colour of shoes.
+C055,"The parcel arrived after its promised date, and its price dropped on the website before it reached me. I do not know whether the shop offers price matching."
+C056,My package is overdue and I noticed the same product is now discounted while it is still in transit.
+C057,"I ordered the blue vase, received a green one, and it was chipped."
+C058,The delivered tea set had a broken cup and one saucer was missing.
+C059,"I received a different phone case from the one ordered, and the screen protector was missing."
+C060,The sweater arrived in the wrong size and its price had dropped after I placed the order; the checkout record confirms the original size but says nothing about price protection.

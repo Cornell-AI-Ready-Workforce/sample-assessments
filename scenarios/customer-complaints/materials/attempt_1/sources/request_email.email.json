@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" data-profile="email">
+<head>
+<meta charset="utf-8">
+<title>Quick review for Friday&#x27;s complaints meeting</title>
+</head>
+<body>
+<main>
+<header data-email><p data-field="from">Morgan Vale &lt;morgan.vale@fernandfable.example&gt;</p><p data-field="to">[You] &lt;you@fernandfable.example&gt;</p><p data-field="date">Wednesday 16 December 2026, 9:10 AM</p><p data-field="subject">Quick review for Friday&#x27;s complaints meeting</p></header>
+<section data-body>
+<p>Hi,</p>
+<p>We have received a batch of 60 written customer complaints about recent orders. Please review the complaint export and prepare a short, accurate summary for Friday's complaints meeting.</p>
+<p>I need:</p>
+<ol><li>The number of complaints in each of our five categories. A complaint can be counted in more than one category.</li><li>The most frequent category and the second most frequent category, with their counts.</li><li>How many of the 60 complaints mention more than one category, and a brief explanation of how this affects the totals.</li><li>In one or two sentences, a notable pattern and any ambiguous classifications or important reporting limitation.</li></ol>
+<p>We need a factual summary only, not recommendations. Please do not propose improvements or actions at this stage, and do not assign root causes. The complaint analysis guidance gives our category definitions and reporting rules.</p>
+<p>Some comments raise more than one issue; others mention concerns that may or may not qualify for a second category. Please make sure the summary represents what the comments actually support. Keep it concise, and do not copy individual comments into it.</p>
+<p>Thanks,<br>Morgan</p>
+<p>Morgan Vale<br>Customer Experience Manager<br>Fern &amp; Fable</p>
+</section>
+</main>
+</body>
+</html>

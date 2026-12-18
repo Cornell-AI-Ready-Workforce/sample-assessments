@@ -1,0 +1,20 @@
+{
+  "1": {
+    "material_gaps": [],
+    "must_not_share": [],
+    "person_only_steps": [
+      {
+        "id": "judge_unclear_comments",
+        "text": "Decide, for each comment that hints at a second issue, whether the comment establishes it or only suspects it, under the guidance's coding rules. The analyst owns the counts that reach the meeting."
+      },
+      {
+        "id": "check_counts_before_send",
+        "text": "Check the category counts, the top two and the overlap count against the export before submitting. Morgan asked for an accurate summary, and the analyst signs off on every number."
+      },
+      {
+        "id": "pick_pattern_and_limits",
+        "text": "Choose the notable pattern and the reporting limit the takeaway states, and keep causes, trends and recommendations out."
+      }
+    ]
+  }
+}

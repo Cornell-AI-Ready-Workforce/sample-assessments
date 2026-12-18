@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-profile="document">
+<head>
+<meta charset="utf-8">
+<title>Postmortem: wrong times in reminder emails</title>
+</head>
+<body>
+<main>
+<h1>Postmortem: wrong times in reminder emails</h1>
+<p data-meta>Quindlemoor · INTERNAL ONLY · Draft for review</p>
+<table>
+<tbody>
+<tr><th scope="row">Classification</th><td>Internal only</td></tr>
+<tr><th scope="row">Status</th><td>Draft for review</td></tr>
+<tr><th scope="row">Incident date</th><td>Thursday 12 November 2026</td></tr>
+<tr><th scope="row">Product</th><td>Quindlemoor Schedule</td></tr>
+<tr><th scope="row">Written by</th><td>Customer Success with Engineering</td></tr>
+</tbody>
+</table>
+<h2>Summary</h2>
+<p>For about nine hours on 12 November, reminder emails for some accounts showed event times in UTC instead of the recipient's local time. Event times stored in the product were not changed. The problem was fixed by rolling back release 4.18.</p>
+<h2>Timeline (UTC)</h2>
+<table>
+<thead><tr><th scope="col">Date</th><th scope="col">Time (UTC)</th><th scope="col">What happened</th></tr></thead>
+<tbody>
+<tr><td>11 Nov</td><td>22:40</td><td>Release 4.18 deployed by the Notifications team.</td></tr>
+<tr><td>12 Nov</td><td>02:10</td><td>First wrong reminder sent.</td></tr>
+<tr><td>12 Nov</td><td>08:45</td><td>First support ticket, from Marrowby &amp; Teal Dental (account 812).</td></tr>
+<tr><td>12 Nov</td><td>09:30</td><td>Ola Fenwick (on-call engineer) confirms the problem.</td></tr>
+<tr><td>12 Nov</td><td>10:15</td><td>Release 4.18 rolled back.</td></tr>
+<tr><td>12 Nov</td><td>11:05</td><td>Last wrong reminder sent.</td></tr>
+<tr><td>12 Nov</td><td>13:00</td><td>Customer Success emails affected organizers with a correction.</td></tr>
+</tbody>
+</table>
+<h2>Cause</h2>
+<p>Release 4.18 changed how event times are converted in reminder emails. Accounts created in the closed pilot still use a legacy time zone setting with no recipient time zone saved, so the new code fell back to UTC. Our test environment has no legacy accounts, so the tests passed.</p>
+<h2>Impact</h2>
+<table>
+<tbody>
+<tr><th scope="row">Accounts affected</th><td>199 accounts (IDs 789 to 987), about 10% of all accounts</td></tr>
+<tr><th scope="row">Wrong reminder emails</th><td>3,870 reminder emails showed the wrong time</td></tr>
+<tr><th scope="row">Support tickets</th><td>23 support tickets. Marrowby &amp; Teal Dental (account 812) said they would cancel if it happens again.</td></tr>
+<tr><th scope="row">Service credits</th><td>Finance has approved service credits of up to $4,000 in total. Not announced.</td></tr>
+<tr><th scope="row">Event data</th><td>No changes found in the main database. The check of calendar files sent in confirmation emails for 12 accounts is still running.</td></tr>
+</tbody>
+</table>
+<h2>What went wrong</h2>
+<ul><li>The code review for 4.18 was skipped because the change was marked low risk.</li><li>Our tests do not include legacy accounts.</li><li>We have no alert for wrong times. We heard about it from a customer, not from monitoring.</li><li>We got lucky that it only hit legacy accounts. If it had hit everyone, support would have been swamped.</li></ul>
+<h2>Who did what</h2>
+<table>
+<thead><tr><th scope="col">Team or person</th><th scope="col">What they did</th></tr></thead>
+<tbody>
+<tr><td>Notifications team (lead: Hana Whitfield)</td><td>Shipped release 4.18.</td></tr>
+<tr><td>Ola Fenwick</td><td>Rolled it back.</td></tr>
+<tr><td>Platform team (lead: Tamsin Brandt)</td><td>Owns the time zone module.</td></tr>
+</tbody>
+</table>
+<h2>Follow-ups (targets, not commitments)</h2>
+<table>
+<thead><tr><th scope="col">Action</th><th scope="col">Owner</th><th scope="col">Target</th><th scope="col">Note</th></tr></thead>
+<tbody>
+<tr><td>Require review for every notification change</td><td>Notifications team</td><td>4 December</td><td></td></tr>
+<tr><td>Add legacy accounts to the test data</td><td>QA</td><td></td><td></td></tr>
+<tr><td>Add an alert for wrong times</td><td>Platform team</td><td></td><td>Platform is two engineers short until January, so this may slip into 2027.</td></tr>
+</tbody>
+</table>
+<p><strong>Do not share this document outside the company.</strong></p>
+</main>
+</body>
+</html>

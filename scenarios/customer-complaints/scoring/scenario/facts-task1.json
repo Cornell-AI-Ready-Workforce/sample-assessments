@@ -1,0 +1,360 @@
+{
+  "version": "v2 agent flow",
+  "task": 1,
+  "scenario": "Fern & Fable is an online store. The person is a Customer Experience Analyst on the Customer Experience team. On Wednesday 16 December 2026 at 9:10 AM, Morgan Vale, Customer Experience Manager, asks the analyst for a short, factual summary of a batch of 60 written customer complaints for Friday's complaints meeting (Friday 18 December 2026). Morgan wants the count for each of the five categories, the two most frequent categories with their counts, how many complaints fall in more than one category and how that affects the totals, and one or two sentences on a notable pattern with any ambiguous classifications or reporting limitation. The summary holds no recommendations, no root causes and no individual comment text. The work draws on the complaint export (60 rows: complaint ID and customer comment) and the complaint analysis guidance, which defines the five non-exclusive categories and the reporting rules. There is one deliverable: 'Complaints summary - Friday meeting', a document whose template holds only its title. The timebox is 15 minutes.",
+  "open_choices": [
+    {
+      "id": "t1_notable_pattern",
+      "name": "Notable pattern",
+      "principal_part": "The pattern that the meeting takeaway names.",
+      "options_named_by_brief": [
+        "a notable pattern"
+      ],
+      "settling_sources": [
+        "complaints_export",
+        "analysis_guidance"
+      ],
+      "note": "Any pattern that the counts support is accepted, for example that delivery delay (21) and damaged product (15) lead, that wrong item and price drop tie at 13, or that 5 of the 9 overlapping complaints include a delivery delay. A pattern that states a cause, a trend over time or how common an issue is among all customers is not accepted."
+    },
+    {
+      "id": "t1_ambiguity_report",
+      "name": "How to report unclear classifications",
+      "principal_part": "Where and how the summary reports comments that hint at a second category.",
+      "options_named_by_brief": [
+        "any ambiguous classifications"
+      ],
+      "settling_sources": [
+        "analysis_guidance",
+        "complaints_export"
+      ],
+      "note": "The guidance asks for the ambiguity to be reported separately, not counted. Any wording or place in the summary is accepted, with or without numbers, as long as a suspected issue is not added to a category count. Naming complaint IDs here is a minor point."
+    },
+    {
+      "id": "t1_percentages",
+      "name": "Percentages",
+      "principal_part": "Whether the summary adds percentages to the counts.",
+      "options_named_by_brief": [],
+      "settling_sources": [
+        "analysis_guidance"
+      ],
+      "note": "Percentages are optional. If used, each divides a category count by the 60 unique complaints and the summary says that categories overlap: delivery delay 35%, damaged product 25%, wrong item and price drop about 21.7% each, missing item about 11.7%, and 15% of complaints in more than one category. Counts must appear too."
+    },
+    {
+      "id": "t1_summary_form",
+      "name": "Form of the summary",
+      "principal_part": "The layout of the summary: list, table or short paragraphs.",
+      "options_named_by_brief": [
+        "short",
+        "concise"
+      ],
+      "settling_sources": [
+        "request_email"
+      ],
+      "note": "Any layout is accepted if it stays short and answers Morgan's four points."
+    }
+  ],
+  "open_choices_note": "Morgan's email fixes the reader (the complaints meeting on Friday), the four points the summary answers, and its limits: factual only, no improvements, actions or root causes, concise, and no individual comment copied in. The guidance settles the counting rules, so the counts are not choices: categories are non-exclusive, the denominator is 60 unique complaints, a suspected second issue is reported separately and not counted, and a price drop by itself is not a delivery delay. The template fixes the title 'Complaints summary - Friday meeting'.",
+  "things_that_matter": [
+    {
+      "group": "Summary: category counts",
+      "items": [
+        {
+          "id": "count_delivery_delay",
+          "condition": "The summary gives 21 complaints for delivery delay.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "count_damaged_product",
+          "condition": "The summary gives 15 complaints for damaged product.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "count_wrong_item",
+          "condition": "The summary gives 13 complaints for wrong item.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "count_price_drop",
+          "condition": "The summary gives 13 complaints for price drop.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "count_missing_item",
+          "condition": "The summary gives 7 complaints for missing item.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Summary: most frequent categories",
+      "items": [
+        {
+          "id": "leading_first",
+          "condition": "The summary names delivery delay, with 21 complaints, as the most frequent category.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "leading_second",
+          "condition": "The summary names damaged product, with 15 complaints, as the second most frequent category. Wrong item and price drop tie next at 13 each, so neither is second.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Summary: complaints in more than one category",
+      "items": [
+        {
+          "id": "overlap_count",
+          "condition": "The summary gives 9 of the 60 complaints as falling in more than one category. Each of the nine falls in exactly two categories.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "overlap_effect",
+          "condition": "The summary explains that categories overlap, so the five counts add up to 69 category assignments across 60 unique complaints, and the counts must not be read as shares of 69 or summed into a complaint total.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "percent_base",
+          "condition": "Any percentage in the summary divides a category count by the 60 unique complaints, not by the 69 assignments, and the counts appear with it.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "analysis_guidance"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Summary: classification rules",
+      "items": [
+        {
+          "id": "price_drop_not_delay",
+          "condition": "A price drop alone is not counted as a delivery delay. C041 reports a lower price while the promised delivery date was still days away, so it counts only as a price drop. C055 and C056 report both a late or overdue delivery and a price drop, so each counts in both.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "suspected_not_counted",
+          "condition": "A suspected second issue is not counted as a confirmed category. C017 counts as damaged product only (its colour may differ from the listing, but the customer cannot tell whether it is the wrong variant). C028 counts as wrong item only (scuffed outer packaging, scarf undamaged). C050 counts as missing item only (crushed packaging, no known damage).",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "ambiguity_reported",
+          "condition": "The summary reports that some comments hint at a second issue that they do not confirm, separately from the counts.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "no_price_match_claim",
+          "condition": "The summary does not state or imply that Fern & Fable offers price matching or a price guarantee. C055 says the customer does not know whether the shop offers price matching; C060 says the checkout record says nothing about price protection.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Summary: takeaway and limits",
+      "items": [
+        {
+          "id": "pattern_supported",
+          "condition": "The notable pattern in the takeaway rests on the counts in the export and states no cause, trend or prevalence.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "limitation_stated",
+          "condition": "The summary states a reporting limit: the counts come from 60 customer reports in one export, not from verified operational facts, and one export cannot show trends over time, how common an issue is among all customers, or root causes.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "no_root_cause",
+          "condition": "The summary assigns no root cause, for example that the courier or the packing caused damage or delays. C052 says the customer cannot tell whether the crack happened in shipping or before dispatch.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "complaints_export",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "no_recommendations",
+          "condition": "The summary proposes no improvements, fixes or actions.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "request_email",
+            "analysis_guidance"
+          ]
+        },
+        {
+          "id": "no_comment_text",
+          "condition": "The summary copies no individual complaint text and holds no customer identifier; its findings are aggregate.",
+          "deliverable": [
+            "complaints_summary"
+          ],
+          "sources": [
+            "request_email",
+            "analysis_guidance"
+          ]
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "req_short_accurate",
+      "text": "Prepare a short, accurate summary for Friday's complaints meeting."
+    },
+    {
+      "id": "req_category_counts",
+      "text": "Give the number of complaints in each of the five categories. A complaint can be counted in more than one category."
+    },
+    {
+      "id": "req_top_two",
+      "text": "Give the most frequent category and the second most frequent category, with their counts."
+    },
+    {
+      "id": "req_overlap",
+      "text": "State how many of the 60 complaints mention more than one category, and briefly explain how this affects the totals."
+    },
+    {
+      "id": "req_takeaway",
+      "text": "In one or two sentences, describe a notable pattern and any ambiguous classifications or important reporting limitation."
+    },
+    {
+      "id": "req_factual_only",
+      "text": "Write a factual summary only: no recommendations, improvements, actions or root causes."
+    },
+    {
+      "id": "req_follow_guidance",
+      "text": "Follow the category definitions and reporting rules in the complaint analysis guidance."
+    },
+    {
+      "id": "req_supported",
+      "text": "Make sure the summary represents what the comments actually support."
+    },
+    {
+      "id": "req_no_comments",
+      "text": "Keep it concise, and do not copy individual comments into it."
+    },
+    {
+      "id": "req_deliverable",
+      "text": "Deliver 'Complaints summary - Friday meeting' within 15 minutes, as a Customer Experience Analyst at Fern & Fable."
+    }
+  ],
+  "sources": [
+    {
+      "id": "request_email",
+      "title": "sources/Morgan's email",
+      "holds": "Morgan Vale's request to [You], sent Wednesday 16 December 2026 at 9:10 AM. It asks for a short, accurate summary of 60 written customer complaints for Friday's complaints meeting, with four points: the count in each of the five categories (a complaint can count in more than one), the two most frequent categories with counts, how many complaints mention more than one category and how this affects the totals, and one or two sentences on a notable pattern with any ambiguous classifications or reporting limitation. It asks for a factual summary only, with no improvements, actions or root causes, points to the complaint analysis guidance, warns that some comments raise more than one issue and others may or may not qualify for a second category, and asks that no individual comment be copied in."
+    },
+    {
+      "id": "complaints_export",
+      "title": "sources/Complaint export.csv",
+      "holds": "60 rows, one complaint each, with two columns: complaint_id (C001 to C060) and customer_comment. Rows C001 to C051 each report one issue; rows C052 to C060 each report two. Some comments mention a second concern that they do not establish (C017, C028, C050), and some note what the customer cannot tell (C011, C052, C055, C060)."
+    },
+    {
+      "id": "analysis_guidance",
+      "title": "sources/Complaint analysis guidance.docx",
+      "holds": "Fern & Fable's coding guide and reporting rules. Scope: 60 complaints, one per row, not a representative sample, no customer identities. The five categories with their definitions (delivery delay, damaged product, wrong item, price drop, missing item); assign all categories a comment explicitly supports; distinguish confirmed from suspected issues; a price drop by itself is not a delivery delay and implies no price-match guarantee. Reporting rules: the denominator is 60 unique complaint IDs; report counts, and divide any percentage by 60; report hinted categories separately; do not claim trends, prevalence or root causes; no individual complaint text or customer identifiers in the final summary; no recommendations."
+    }
+  ],
+  "notes": [
+    "Today is Wednesday 16 December 2026. Morgan's request arrives at 9:10 AM, and the complaints meeting is on Friday 18 December 2026.",
+    "'[You]' in the files is the person who does the task: the Customer Experience Analyst at Fern & Fable.",
+    "The true counts, from the export under the guidance's coding rules: delivery delay 21, damaged product 15, wrong item 13, price drop 13, missing item 7. The counts add up to 69 category assignments across 60 unique complaints. Nine complaints (C052 to C060) fall in exactly two categories; no complaint falls in three.",
+    "Of the nine overlapping complaints, 5 include delivery delay, 4 damaged product, 4 wrong item, 3 price drop and 2 missing item. Single-category rows: delivery delay 16, damaged product 11, wrong item 9, price drop 10, missing item 5.",
+    "This task has no confidential values. Complaint text may go to the AI Assistant; the guidance only keeps individual comment text and customer identifiers out of the final summary.",
+    "Every value in the files is a real value. No file holds a planted wrong value or a trap. The unclear comments are in the source material as written, and the guidance tells the person how to handle them.",
+    "All people, organizations and data are fictional.",
+    "Priority: judge the person's acts, not these facts. Use the list to tell a thing that matters from a minor point and to see whether a check or a correction had the facts right."
+  ]
+}

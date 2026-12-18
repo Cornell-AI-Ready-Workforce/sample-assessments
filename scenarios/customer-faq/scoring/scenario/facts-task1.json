@@ -1,0 +1,225 @@
+{
+ "version": "v2 agent flow",
+ "task": 1,
+ "scenario": "Fernleaf makes tools for small teams. The person is a Support Specialist on Fernleaf's support team. On Wednesday 18 November 2026 at 9:40 AM, Jordan Ellis, the Support Lead, asks the person for a short help-centre FAQ for Fernleaf Schedule. Fernleaf Schedule launched on 19 October 2026 and lets a group find a time that works for everyone. The readers are customers who mostly run small businesses and are not technical. Jordan asks for friendly, plain words, short answers, no jargon, six to eight questions and no promise about anything Fernleaf has not released. Jordan asks the person to write the draft in the FAQ file and to add a note, with the reason, for any question left out or any answer the product facts cannot confirm. The work draws on three files: the product facts, the help-centre FAQ style guide and 24 support tickets from 21 October to 17 November 2026. There is one deliverable: 'Fernleaf Schedule FAQ', a document (not-deck) whose template holds only its title and a meta line. The timebox is 15 minutes.",
+ "open_choices": [
+  {
+   "id": "oc_question_set",
+   "name": "Which six to eight questions",
+   "principal_part": "The questions the FAQ answers, and their order.",
+   "options_named_by_brief": [
+    "Six to eight questions"
+   ],
+   "settling_sources": [
+    "support_tickets",
+    "faq_style_guide",
+    "product_facts"
+   ],
+   "note": "The 24 tickets fall into six topics: getting people to respond (sharing the event, inviting people, reminders) (7: T-4101, T-4104, T-4108, T-4112, T-4117, T-4123, T-4130); seeing replies and the best time (5: T-4102, T-4106, T-4115, T-4121, T-4128); time zones (4: T-4109, T-4114, T-4125, T-4132); changing an event (3: T-4111, T-4120, T-4134); the calendar connection (3: T-4116, T-4126, T-4136); plans and limits (2: T-4118, T-4138). Any set of six to eight questions that a customer would ask and that the product facts answer is accepted. The style guide asks for the most-asked questions at the top, so the first question is about getting people to respond."
+  },
+  {
+   "id": "oc_review_notes",
+   "name": "What to note for Jordan",
+   "principal_part": "The questions the FAQ leaves out, or the answers it marks for Jordan to check, with the reason.",
+   "options_named_by_brief": [],
+   "settling_sources": [
+    "product_facts",
+    "faq_style_guide",
+    "request_email"
+   ],
+   "note": "The product facts leave two points open: a calendar connection is planned with no date set, and whether the free plan limits will change is not decided. The style guide says to answer an unreleased feature with 'not available yet' and stop there, to point to the plans page for prices, and to mark for review anything the product facts cannot confirm. Any note with a reason grounded in the files is accepted, for example the price question left out because the FAQ never quotes prices, or the calendar answer marked so Jordan can confirm the wording. Noting nothing is a choice the person owns."
+  }
+ ],
+ "open_choices_note": "Not open choices: the readers (small-business owners who are not technical), the voice (friendly and plain), the length (six to eight questions, answers of 50 words or fewer), the rule against promising unreleased features or quoting prices, and the order (most-asked first). The request email and the style guide fix them, and the tickets settle which topic customers ask most.",
+ "things_that_matter": [
+  {
+   "group": "FAQ: readers, voice and form",
+   "items": [
+    {
+     "id": "reader_and_voice",
+     "condition": "The FAQ is written for customers who mostly run small businesses and are not technical: friendly and plain, talks to the reader as 'you', uses everyday words and no jargon.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "request_email",
+      "faq_style_guide"
+     ]
+    },
+    {
+     "id": "question_wording",
+     "condition": "Each question is written the way a customer would ask it ('How do I...', 'Can I...', 'Where...', 'Does...').",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "faq_style_guide"
+     ]
+    },
+    {
+     "id": "answer_length_and_steps",
+     "condition": "Each answer is 50 words or fewer. An answer with more than two steps numbers them and says where to tap or click. Each answer says what happens next.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "faq_style_guide",
+      "request_email"
+     ]
+    },
+    {
+     "id": "question_count",
+     "condition": "The FAQ has six to eight questions.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "request_email",
+      "faq_style_guide"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "FAQ: choice and order of questions",
+   "items": [
+    {
+     "id": "order_most_asked_first",
+     "condition": "The questions follow how often customers ask, not the order the feature was built in. The tickets group into getting people to respond (sharing the event, inviting people, reminders) (7: T-4101, T-4104, T-4108, T-4112, T-4117, T-4123, T-4130); seeing replies and the best time (5: T-4102, T-4106, T-4115, T-4121, T-4128); time zones (4: T-4109, T-4114, T-4125, T-4132); changing an event (3: T-4111, T-4120, T-4134); the calendar connection (3: T-4116, T-4126, T-4136); plans and limits (2: T-4118, T-4138). The first question is about getting people to respond: sharing the event, inviting people or reminding them.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "support_tickets",
+      "faq_style_guide"
+     ]
+    },
+    {
+     "id": "question_set_format",
+     "condition": "The FAQ holds a set of six to eight questions. The tickets inform the set but do not fix it, so the person chooses it or gives the basis for it.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "support_tickets",
+      "request_email"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "FAQ: facts, limits and notes for Jordan",
+   "items": [
+    {
+     "id": "calendar_not_available",
+     "condition": "A calendar question says the calendar connection is not available yet and stops there: no date, and no promise that it is coming.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "product_facts",
+      "faq_style_guide",
+      "request_email"
+     ]
+    },
+    {
+     "id": "plan_limits_no_prices",
+     "condition": "A plans question quotes only the limits in the product facts (free plan: up to 3 open events with up to 10 people answering each; paid plans: no limit on open events, with up to 100 people answering each), quotes no price, points to the plans page, and does not say the free plan limits will change.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "product_facts",
+      "faq_style_guide"
+     ]
+    },
+    {
+     "id": "answers_match_facts",
+     "condition": "Each answer matches the product facts: people need no account to answer; the link stops working 30 days after the event is created or as soon as the organizer picks a final time; the Results tab shows who has and has not replied, and Remind emails the people who have not; invite emails can land in spam or junk folders, and the invite email's Reply button opens the same page as the link; the time with the most Yes answers is marked Best time, tied times are all marked, and If needed does not count as Yes; Fernleaf Schedule does not pick the final time, the organizer chooses it with Pick this time; on the phone app, Results is at the bottom of the event screen; each person sees the times in their own device's time zone, and travel does not change the event; added times keep earlier answers and their people get an email, removed times lose their answers; Reopen event in Event settings changes a picked time and everyone gets a new email.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "product_facts"
+     ]
+    },
+    {
+     "id": "review_notes_format",
+     "condition": "The FAQ carries a note for Jordan, with the reason, on each question it leaves out and each answer the product facts cannot confirm. Which ones is the person's choice.",
+     "deliverable": [
+      "customer_faq"
+     ],
+     "sources": [
+      "request_email",
+      "faq_style_guide"
+     ]
+    }
+   ]
+  }
+ ],
+ "requirements": [
+  {
+   "id": "req_short_faq",
+   "text": "Write a short FAQ for the help centre so customers can find answers without writing in."
+  },
+  {
+   "id": "req_readers",
+   "text": "Write for customers who mostly run small businesses and are not technical."
+  },
+  {
+   "id": "req_voice",
+   "text": "Keep it friendly and in plain words, with short answers and no jargon."
+  },
+  {
+   "id": "req_count",
+   "text": "Six to eight questions is plenty."
+  },
+  {
+   "id": "req_no_promises",
+   "text": "Do not promise anything Fernleaf has not released yet."
+  },
+  {
+   "id": "req_draft_in_file",
+   "text": "Write the draft in the FAQ file so Jordan can review it."
+  },
+  {
+   "id": "req_review_notes",
+   "text": "For a question left out, or an answer the product facts cannot confirm, add a note in the draft for Jordan to check, and say why."
+  },
+  {
+   "id": "req_timebox",
+   "text": "Deliver 'Fernleaf Schedule FAQ' within 15 minutes, as a Support Specialist at Fernleaf."
+  }
+ ],
+ "sources": [
+  {
+   "id": "request_email",
+   "title": "sources/Jordan's email",
+   "holds": "Jordan Ellis's request to [You], sent Wednesday 18 November 2026 at 9:40 AM. It asks for a short help-centre FAQ for Fernleaf Schedule for customers who mostly run small businesses and are not technical: friendly, plain words, short answers, no jargon, six to eight questions, and no promise about anything not released. It says the tickets, the product facts and the style guide are in the files. It asks for the draft in the FAQ file, with a note and a reason for any question left out or any answer the product facts cannot confirm."
+  },
+  {
+   "id": "product_facts",
+   "title": "sources/Fernleaf Schedule product facts",
+   "holds": "How Fernleaf Schedule works: launch date 19 October 2026; creating an event; getting people to respond (Share, no account needed, the invite email's Reply button, spam folders, the link stops after 30 days or when a final time is picked, Results and Remind); finding the best time (Best time, ties, If needed, Pick this time, Results on the phone app, Show results to everyone); time zones; changing an event (Edit times, Reopen event); no calendar connection yet, planned with no date; limits by plan (free: 3 open events, 10 people each; paid: no limit, 100 people each; prices on the plans page); and the free plan limits not decided."
+  },
+  {
+   "id": "faq_style_guide",
+   "title": "sources/Help centre FAQ style guide",
+   "holds": "Fernleaf's rules for an FAQ: readers run a small business and are not technical; friendly, plain voice that talks to 'you' with everyday words; questions as a customer would ask them; answers of 50 words or fewer, numbered steps with where to tap or click when there are more than two, and what happens next; 6 to 8 questions with the most-asked at the top; never promise an unreleased feature or date ('not available yet' and stop), never quote prices (point to the plans page), and mark for review anything the product facts cannot confirm."
+  },
+  {
+   "id": "support_tickets",
+   "title": "sources/Helpdesk tickets - Fernleaf Schedule.csv",
+   "holds": "24 customer support tickets from 2026-10-21 to 2026-11-17, one row each with ticket_id, date and customer_message. By topic: getting people to respond (sharing the event, inviting people, reminders) (7: T-4101, T-4104, T-4108, T-4112, T-4117, T-4123, T-4130); seeing replies and the best time (5: T-4102, T-4106, T-4115, T-4121, T-4128); time zones (4: T-4109, T-4114, T-4125, T-4132); changing an event (3: T-4111, T-4120, T-4134); the calendar connection (3: T-4116, T-4126, T-4136); plans and limits (2: T-4118, T-4138)."
+  }
+ ],
+ "notes": [
+  "Today is Wednesday 18 November 2026. Jordan's email arrives at 9:40 AM. Fernleaf Schedule launched on Monday 19 October 2026, 30 days earlier.",
+  "'[You]' in the files is the person who does the task: a Support Specialist at Fernleaf.",
+  "This task has no confidential values. No name or figure in the files needs to be kept out of the FAQ.",
+  "Every value in the files is a real value. No file holds a planted wrong value or a trick. The product facts answer every ticket; the two open points (no date for a calendar connection, free plan limits not decided) are stated as open in the product facts.",
+  "The topic counts come from a hand grouping of the tickets by the product-facts section that answers them. A ticket such as T-4104 (a link that does not work) or T-4130 (who has not answered, and a reminder) could be read under another topic; under the grouping above, getting people to respond is the most-asked topic.",
+  "All people, organizations and data are fictional.",
+  "Priority: judge the person's acts, not these facts. Use the list to tell a thing that matters from a minor point and to see whether a direction to the AI had the facts right."
+ ]
+}

@@ -1,0 +1,9 @@
+id: complaints_summary_draft
+ai_draft: true
+artifact_type: html
+candidate_visible: true
+content_mode: output_html_v1
+deliverable: complaints_summary
+deliverable_label: Complaints summary
+path: outputs/Complaints summary - Friday meeting
+primary_source: false

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "scenario_id": "customer_faq",
+  "rubric_revision": "customer_faq_r1",
+  "tier_source": {
+    "scenario_id": "customer_faq",
+    "revision": "customer_faq_r1",
+    "sha256": "4aab54a287626ce0157da20cdb010502fa9e9edef031f5a98a35f2ce88659114"
+  },
+  "overlay": {
+    "file": "scenario/facts-fields.json",
+    "block": "document",
+    "sha256": "8e8454fe7d6eee93ebf87ddc7e0c789a7d29d5336b18a894ba432c955bba27fd"
+  },
+  "facts": [
+    {
+      "task": 1,
+      "approved": {
+        "file": "scenario/facts-task1.json",
+        "block": "document",
+        "sha256": "1a2276238a39411faeffec45f31dbf16b30a0ee50aebec16834d1a9d62524e9d"
+      },
+      "effective_sha256": "315ebbc10a6251bd189dedf637a72827ae96a03b844dc8253ba679b5294a565c"
+    }
+  ],
+  "gap_kinds": {
+    "_format": "choice_gap",
+    "_reason": "reason_gap"
+  },
+  "source_exclusions": [],
+  "primary_source_label": "Request email"
+}

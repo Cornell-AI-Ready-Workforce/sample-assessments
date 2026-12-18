@@ -1,0 +1,6 @@
+id: support_tickets
+path: sources/Helpdesk tickets - Fernleaf Schedule.csv
+artifact_type: csv
+candidate_visible: true
+deliverable: null
+primary_source: false

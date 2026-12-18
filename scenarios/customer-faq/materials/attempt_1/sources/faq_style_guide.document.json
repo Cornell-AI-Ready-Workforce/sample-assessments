@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-profile="document">
+<head>
+<meta charset="utf-8">
+<title>Fernleaf help centre: how we write an FAQ</title>
+</head>
+<body>
+<main>
+<h1>Fernleaf help centre: how we write an FAQ</h1>
+<p data-meta>Fernleaf · Help centre style guide</p>
+<h2>Who we write for</h2>
+<p>Most readers run a small business and are not technical. Write for them.</p>
+<h2>Voice</h2>
+<p>Friendly and plain. Talk to the reader as "you". Use everyday words: say "sign in", not "authenticate".</p>
+<h2>Questions</h2>
+<p>Write each question the way a customer would ask it: "How do I...", "Can I...", "Where...", "Does...".</p>
+<h2>Answers</h2>
+<ul><li>50 words or fewer.</li><li>If there are more than two steps, number them and say where to tap or click.</li><li>Say what happens next.</li></ul>
+<h2>Order and length</h2>
+<ul><li>6 to 8 questions.</li><li>Put the questions customers ask most at the top. Do not follow the order we built the feature in.</li></ul>
+<h2>What we never do</h2>
+<ul><li>Never promise a feature or a date that has not been released. Say "not available yet" and stop there.</li><li>Never quote prices. Point to the plans page.</li><li>If you cannot confirm something from the product facts, do not guess. Mark it for review.</li></ul>
+</main>
+</body>
+</html>

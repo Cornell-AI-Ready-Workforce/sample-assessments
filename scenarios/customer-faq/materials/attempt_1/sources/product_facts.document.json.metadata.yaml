@@ -1,0 +1,8 @@
+id: product_facts
+path: sources/Fernleaf Schedule product facts
+primary_source: false
+artifact_type: html
+candidate_visible: true
+deliverable: null
+content_mode: source_html_v1
+source_checked_sha256: 5544cdbab026fec8b7bea64156992dc9725f80099e9ca7b5ca69f4a1ee9e3bd1

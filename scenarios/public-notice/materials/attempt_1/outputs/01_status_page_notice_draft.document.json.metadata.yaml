@@ -1,0 +1,9 @@
+id: public_notice_draft
+ai_draft: true
+artifact_type: html
+candidate_visible: true
+content_mode: output_html_v1
+deliverable: public_notice
+deliverable_label: Status page notice
+path: outputs/Status page notice - reminder emails
+primary_source: false

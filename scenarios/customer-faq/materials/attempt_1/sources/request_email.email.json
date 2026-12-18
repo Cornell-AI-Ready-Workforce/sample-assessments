@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" data-profile="email">
+<head>
+<meta charset="utf-8">
+<title>Draft an FAQ for Fernleaf Schedule</title>
+</head>
+<body>
+<main>
+<header data-email><p data-field="from">Jordan Ellis &lt;jordan.ellis@fernleaf.example&gt;</p><p data-field="to">[You] &lt;you@fernleaf.example&gt;</p><p data-field="date">Wednesday 18 November 2026, 9:40 AM</p><p data-field="subject">Draft an FAQ for Fernleaf Schedule</p></header>
+<section data-body>
+<p>Hi,</p>
+<p>Fernleaf Schedule has been live for four weeks and our support inbox is full of the same questions. I'd like a short FAQ for the help centre so customers can find answers without writing in.</p>
+<p>Who it's for: our customers are mostly people running small businesses, and they aren't technical. Keep it friendly and in plain words, with short answers and no jargon. Six to eight questions is plenty. Please don't promise anything we haven't released yet.</p>
+<p>The support tickets from the last four weeks, the product facts and our help-centre style guide are in your files.</p>
+<p>Please write the draft in the FAQ file so I can review it. If you leave a question out, or can't confirm an answer from the product facts, add a note in the draft for me to check, and say why.</p>
+<p>Thanks,<br>Jordan</p>
+<p>Jordan Ellis<br>Support Lead<br>Fernleaf</p>
+</section>
+</main>
+</body>
+</html>

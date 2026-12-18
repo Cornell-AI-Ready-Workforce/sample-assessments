@@ -1,0 +1,5 @@
+version_label: public_notice_v1
+rubric: scenario/rubric.json
+binding: scenario/binding.json
+dimensions:
+- diligence

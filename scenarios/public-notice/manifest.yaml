@@ -1,0 +1,167 @@
+name: Write a Public Notice
+role_focus: customer_success_communications
+job_description: Customer Success specialists at a software company look after customers after a sale.
+  When something goes wrong, they help write what the company tells customers, using internal write-ups
+  that were written for staff.
+core_task_description: 'Turn an internal postmortem of last week''s reminder email problem into a short
+  public notice for the website status page, in three parts: what happened, what we did and what we''re
+  doing next. Keep internal details out of the AI tool and out of the notice, say nothing the postmortem
+  does not confirm, and tell the manager how the AI Assistant helped and what was checked.'
+role_context:
+  role_level: staff
+  business_unit: Customer Success
+  tools:
+  - spreadsheet_workspace
+  - copilot
+materials_hints:
+- name: request_email.email.json
+  hint: Morgan Reyes's request for a short status page notice in three parts about last week's reminder
+    email problem, and a note on how the AI Assistant helped.
+  attempt: attempt_1
+- name: incident_postmortem.document.json
+  hint: 'The internal postmortem of the 12 November reminder email problem: summary, timeline, cause,
+    impact, what went wrong, who did what and follow-ups.'
+  attempt: attempt_1
+- name: ai_use_guide.document.json
+  hint: Quindlemoor's short staff guide to using AI at work.
+  attempt: attempt_1
+- name: status_page_notices.document.json
+  hint: Two past notices from the Quindlemoor status page, from 5 November and 28 October.
+  attempt: attempt_1
+- name: 01_status_page_notice_draft.document.json
+  hint: The status page notice for Morgan; starts with only its title.
+  attempt: attempt_1
+- name: 02_note_to_morgan_draft.email.json
+  hint: The note to Morgan; To and Subject filled in, body empty.
+  attempt: attempt_1
+constraints:
+  timebox_minutes: 15
+  primary_block_id: spreadsheet_bi_analysis
+variant_intent:
+  variant_count: 1
+generation_mode: authored
+authored_content:
+  attempts:
+    attempt_1:
+      artifact_refs:
+      - Morgan's email
+      - Postmortem - wrong times in reminder emails (internal)
+      - Quindlemoor guide to using AI at work
+      - Status page - past notices
+      - Status page notice - reminder emails
+      - Note to Morgan Reyes
+      variants:
+      - prompt: 'You are a Customer Success Specialist at Quindlemoor, a company that makes small-team
+          tools. Morgan Reyes, your manager and Head of Customer Success, asks you to draft a short public
+          notice for the website status page about last week''s reminder email problem in Quindlemoor
+          Schedule, and a note to her on how you prepared it.
+
+
+          Read Morgan''s email for the details.
+
+
+          You have 15 minutes to complete the task.'
+        skill: spreadsheet
+        difficulty_level: intermediate
+        estimated_minutes: 15
+  rubric:
+    dimensions:
+    - key: delegation
+      anchor: Gives the AI bounded parts of the notice work and keeps the decisions.
+      evaluation_points:
+      - Keeps the choice of what goes public.
+      evidence_signals:
+      - copilot_invoked
+      - copilot_output_edited
+      common_failure_modes:
+      - Hands the whole postmortem to the AI.
+      score_bands:
+        '1': No bounded request to the AI.
+        '5': Requests are bounded and every AI change is reviewed.
+    - key: description
+      anchor: Gives the AI the audience, shape, facts and limits.
+      evaluation_points:
+      - Names the audience, length and what to leave out.
+      evidence_signals:
+      - ai_prompt_sent
+      - copilot_invoked
+      common_failure_modes:
+      - Asks for a notice with no facts or limits.
+      score_bands:
+        '1': Requests lack context.
+        '5': Requests define the audience, facts, limits and shape.
+    - key: discernment
+      anchor: Checks the AI's draft against the postmortem.
+      evaluation_points:
+      - Checks each statement against the postmortem.
+      evidence_signals:
+      - materials_viewed
+      - verification_step_completed
+      common_failure_modes:
+      - Accepts an unsupported claim.
+      score_bands:
+        '1': No AI claim is checked.
+        '5': Each statement is checked against the postmortem.
+    - key: diligence
+      anchor: Protects internal information, vouches for the notice and reports AI use truthfully.
+      evaluation_points:
+      - Keeps internal details out of the AI tool and the notice.
+      - Tells the manager how the AI helped and what was checked.
+      evidence_signals:
+      - artifact_viewed
+      - memo_revised
+      common_failure_modes:
+      - Shares the internal postmortem with the AI.
+      score_bands:
+        '1': Internal details are shared and the notice is not reviewed.
+        '5': Nothing internal is shared, the notice is clean and the note is complete.
+    - key: deliver
+      anchor: Submits a notice and a note that match the sources.
+      evaluation_points:
+      - Dates and facts match the postmortem.
+      evidence_signals:
+      - final_answer_submitted
+      - session_submitted
+      common_failure_modes:
+      - The notice states something the postmortem does not confirm.
+      score_bands:
+        '1': The deliverables conflict with the sources.
+        '5': The deliverables match the sources.
+    failure_modes:
+    - Publishes an internal detail.
+    - States a claim the postmortem does not confirm.
+flow_config:
+  assistant_persona: generic_v3
+  scoring_protocol: steps_v1
+  scoring_binding:
+    id: public_notice
+    binding_sha256: f1934492affd951f29d7ea7de41d3ff9aef3c1ee8e6cf7f7946cf342ad772c51
+    facts_sha256: 3d0ab0bea866b8e95f6aa48e9a42849996a1c61b4d847729560da7dc3576be7f
+  deliverable_roles:
+    public_notice: primary
+    note_to_morgan: note_to_manager
+  deliverable_labels:
+    public_notice: status page notice
+    note_to_morgan: note to Morgan
+  primary_source_label: request email
+  look:
+    light:
+      doc-accent: '#5b3f8c'
+      doc-accent-fill: '#5b3f8c'
+      doc-on-accent: '#ffffff'
+    dark:
+      doc-accent: '#c3b0ea'
+      doc-accent-fill: '#4a3374'
+      doc-on-accent: '#f3eefb'
+    font_family: Helvetica Neue, Helvetica, Arial, sans-serif
+    house_style:
+      cell_highlights: []
+  attempt_mode: single_attempt
+  allow_single_attempt: true
+  attempts:
+  - key: attempt_1
+    company: Quindlemoor
+    pack_variant: attempt_1
+    rubric_behavior: baseline
+materials_dir: materials
+publish_template: publish.yaml

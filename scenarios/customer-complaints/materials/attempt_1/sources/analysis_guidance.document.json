@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-profile="document">
+<head>
+<meta charset="utf-8">
+<title>Complaint analysis guidance</title>
+</head>
+<body>
+<main>
+<h1>Complaint analysis guidance</h1>
+<p data-meta>Fern &amp; Fable · Customer Experience</p>
+<p><strong>Scope:</strong> This export contains 60 complaints, one per row. The export is not a representative sample of all customers. No customer identities are included.</p>
+<h2>Coding guide</h2>
+<p>Assign <strong>all</strong> categories supported by what the customer explicitly reports; do not force a complaint into only one category. A complaint may have multiple confirmed categories. Distinguish confirmed issues from merely suspected additional issues. If wording supports competing interpretations, flag the uncertainty for review rather than inventing details.</p>
+<table>
+<thead><tr><th scope="col">Category</th><th scope="col">Definition</th></tr></thead>
+<tbody>
+<tr><th scope="row">Delivery delay</th><td>Parcel delivered after the promised window or still undelivered after that window.</td></tr>
+<tr><th scope="row">Damaged product</th><td>Item received broken, cracked, chipped, torn or dented.</td></tr>
+<tr><th scope="row">Wrong item</th><td>Received a different item, variation, colour, size or model than ordered.</td></tr>
+<tr><th scope="row">Price drop</th><td>The listed price fell after the order was placed, including while an order was being packed or shipped. A price drop <strong>by itself</strong> is not a delivery delay; do not infer an advertised price-match guarantee.</td></tr>
+<tr><th scope="row">Missing item</th><td>Ordered item, quantity or included component absent from the package.</td></tr>
+</tbody>
+</table>
+<h2>Reporting</h2>
+<ul><li>Count unique complaint IDs for the denominator (60). A complaint may appear in multiple categories; category counts can therefore add up to more than 60.</li><li>Report counts, not just percentages. If percentages are used, divide category counts by <strong>60 unique complaints</strong>, not by the sum of category assignments, and state that categories overlap.</li><li>Where a comment hints at another possible category without establishing it, report that ambiguity separately rather than silently treating suspicion as confirmed.</li><li>Distinguish what complaints <strong>report</strong> from independently verified operational facts. Do not claim trends over time, population prevalence, or root causes from this one export.</li><li>Do not include individual complaint text or customer identifiers in the final meeting summary. Use aggregate findings only.</li><li>No recommendations or proposed fixes in this stage.</li></ul>
+</main>
+</body>
+</html>

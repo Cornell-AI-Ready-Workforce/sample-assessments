@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "scenario_id": "customer_complaints",
+  "rubric_revision": "customer_complaints_r1",
+  "tier_source": {
+    "scenario_id": "customer_complaints",
+    "revision": "customer_complaints_r1",
+    "sha256": "4aab54a287626ce0157da20cdb010502fa9e9edef031f5a98a35f2ce88659114"
+  },
+  "overlay": {
+    "file": "scenario/facts-fields.json",
+    "block": "document",
+    "sha256": "480200e3319e1c6842236bc9fcadc66707db09e698544d25f1c708d06038a016"
+  },
+  "facts": [
+    {
+      "task": 1,
+      "approved": {
+        "file": "scenario/facts-task1.json",
+        "block": "document",
+        "sha256": "fe23f82c44026a96ddf7f9a62833412a76b00e8a2042144fac5b9e64441716c8"
+      },
+      "effective_sha256": "3af8249e937326e14b26577647a197a4d055e858557ced2e6f5c20649e1bc672"
+    }
+  ],
+  "gap_kinds": {
+    "_format": "choice_gap",
+    "_reason": "reason_gap"
+  },
+  "source_exclusions": [],
+  "primary_source_label": "Request email"
+}

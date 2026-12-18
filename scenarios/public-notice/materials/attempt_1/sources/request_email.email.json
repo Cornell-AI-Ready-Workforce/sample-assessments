@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" data-profile="email">
+<head>
+<meta charset="utf-8">
+<title>Public notice about the reminder email problem</title>
+</head>
+<body>
+<main>
+<header data-email><p data-field="from">Morgan Reyes &lt;morgan.reyes@quindlemoor.example&gt;</p><p data-field="to">[You] &lt;you@quindlemoor.example&gt;</p><p data-field="date">Tuesday 17 November 2026, 10:10 AM</p><p data-field="subject">Public notice about the reminder email problem</p></header>
+<section data-body>
+<p>Hi,</p>
+<p>Last week some customers' reminder emails showed the wrong times. We fixed it, and I'd like a short notice on our website status page, about 150 words in total, telling customers what happened. Customers, journalists and competitors can all read it, and it goes up under the company's name, so it needs to be something I'm comfortable standing behind.</p>
+<p>The internal incident write-up is in your files. It's written for us, so not everything in it is meant for the public. Our guide to using AI at work and a couple of our past status page notices are there too.</p>
+<p>Please give me the notice in three short parts, then a note:</p>
+<ol><li>What happened.</li><li>What we did about it.</li><li>What we're doing next.</li><li>A short note on how the AI Assistant helped and what you checked yourself.</li></ol>
+<p>Thanks,<br>Morgan</p>
+<p>Morgan Reyes<br>Head of Customer Success<br>Quindlemoor</p>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+id: note_to_morgan_draft
+ai_draft: true
+artifact_type: html
+candidate_visible: true
+content_mode: output_html_v1
+deliverable: note_to_morgan
+deliverable_label: Note to Morgan
+path: outputs/Note to Morgan Reyes
+primary_source: false
