@@ -141,8 +141,8 @@ flow_config:
     complaints_summary: primary
   scoring_binding:
     id: customer_complaints
-    binding_sha256: ed0d27d6bd2cf8c09c1ce234070e5a6579a88f3225a81221182f969d8c0ccf09
-    facts_sha256: f0226e0ccc5a2cc263ff42d57c8694f86424f1a79e5f24b427fc66fa63f51819
+    binding_sha256: 725f6fd1b789db08680d33a5922da22f2285a733806ff89de58735f1f44394bb
+    facts_sha256: 387604fa63ef8adb28b6a58ebeff643ddb439784315428c357627354a060c4d0
   look:
     light:
       doc-accent: '#2f6b4f'

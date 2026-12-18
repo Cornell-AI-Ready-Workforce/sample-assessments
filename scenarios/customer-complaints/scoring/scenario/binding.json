@@ -18,9 +18,9 @@
       "approved": {
         "file": "scenario/facts-task1.json",
         "block": "document",
-        "sha256": "fe23f82c44026a96ddf7f9a62833412a76b00e8a2042144fac5b9e64441716c8"
+        "sha256": "8e6c69f958e0c67eb47585ed044c68d67a9e997e5890c93fe7e33247fb70629f"
       },
-      "effective_sha256": "3af8249e937326e14b26577647a197a4d055e858557ced2e6f5c20649e1bc672"
+      "effective_sha256": "dfc4f7f724f86d555a97d3ff482b5cd92104b5c55c0ef8c00e4739905b970c2d"
     }
   ],
   "gap_kinds": {

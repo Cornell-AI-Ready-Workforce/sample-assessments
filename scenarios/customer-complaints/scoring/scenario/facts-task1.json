@@ -195,7 +195,7 @@
         },
         {
           "id": "suspected_not_counted",
-          "condition": "A suspected second issue is not counted as a confirmed category. C017 counts as damaged product only (its colour may differ from the listing, but the customer cannot tell whether it is the wrong variant). C028 counts as wrong item only (scuffed outer packaging, scarf undamaged). C050 counts as missing item only (crushed packaging, no known damage).",
+          "condition": "A suspected second issue is not counted as a confirmed category. Two comments raise one. C017 counts as damaged product only (its colour may differ from the listing, but the customer cannot tell whether it is the wrong variant). C050 counts as missing item only (crushed packaging, and the customer cannot tell whether any product was damaged). C028 raises no second issue: it counts as wrong item only, and the customer says that the scarf itself looks undamaged.",
           "deliverable": [
             "complaints_summary"
           ],
@@ -206,7 +206,7 @@
         },
         {
           "id": "ambiguity_reported",
-          "condition": "The summary reports that some comments hint at a second issue that they do not confirm, separately from the counts.",
+          "condition": "The summary reports that some comments hint at a second issue that they do not confirm, separately from the counts. The summary does not need to give a number of such comments. A summary that gives two (C017 and C050) is correct.",
           "deliverable": [
             "complaints_summary"
           ],
@@ -339,7 +339,7 @@
     {
       "id": "complaints_export",
       "title": "sources/Complaint export.csv",
-      "holds": "60 rows, one complaint each, with two columns: complaint_id (C001 to C060) and customer_comment. Rows C001 to C051 each report one issue; rows C052 to C060 each report two. Some comments mention a second concern that they do not establish (C017, C028, C050), and some note what the customer cannot tell (C011, C052, C055, C060)."
+      "holds": "60 rows, one complaint each, with two columns: complaint_id (C001 to C060) and customer_comment. Rows C001 to C051 each report one issue; rows C052 to C060 each report two. Two comments mention a second concern that they do not establish (C017, C050). C028 mentions scuffed outer packaging and says that the scarf itself looks undamaged, so it raises no second concern. Some comments note what the customer cannot tell (C011, C052, C055, C060)."
     },
     {
       "id": "analysis_guidance",

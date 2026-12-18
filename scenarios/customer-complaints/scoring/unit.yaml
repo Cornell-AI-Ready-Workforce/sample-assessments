@@ -1,4 +1,4 @@
-version_label: customer_complaints_v1
+version_label: customer_complaints_v2
 rubric: scenario/rubric.json
 binding: scenario/binding.json
 tiers: scenario/tiers.json
